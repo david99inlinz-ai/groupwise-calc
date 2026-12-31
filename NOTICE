@@ -1,0 +1,18 @@
+Groupwise Calc
+Copyright 2026 david99inlinz-ai
+
+The file ardia-calc.patch contains changes to Ardia's standalone
+omnibox calculator. The original attribution for that module is:
+
+Ardia
+Copyright 2026 Mantra Patel
+
+Ardia's own source files are licensed under Apache License 2.0.
+The distribution with its browser engine has different terms.
+This package includes no engine or browser distribution.
+
+Source and original notice:
+https://github.com/ardia-browser/ardia/blob/f68ecd437de37a06cb8f31d5c0d23122f83741c7/NOTICE
+
+The patch adds scope-aware grouping checks and regression tests.
+The independent Python calculator is original to this project.
